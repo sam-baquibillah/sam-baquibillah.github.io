@@ -1,13 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | SAM BAQUIBILLAH</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | SAM BAQUIBILLAH</title><meta name="description" content="Contact Sam Baquibillah, Senior DevOps, AI and Cybersecurity Engineer.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
             --primary: #0066FF;
             --primary-dark: #0052CC;
             --secondary: #7B61FF;
@@ -596,423 +593,109 @@
             .contact-form { padding: 1.5rem; }
             .contact-info-card, .response-card { padding: 1.5rem; }
         }
-    </style>
-</head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="logo">
-                <div class="logo-icon">SB</div>
-                <span>SAM BAQUIBILLAH</span>
-            </a>
-            <div class="nav-links">
-                <a href="index.html" class="nav-link">Home</a>
-                <a href="projects.html" class="nav-link">Projects</a>
-                <a href="resume.html" class="nav-link">Resume</a>
-                <a href="contact.html" class="nav-link active">Contact</a>
-                <a href="contact.html" class="btn btn-primary">Hire Me</a>
-            </div>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="availability">
-                    <i class="fas fa-circle"></i>
-                    Available Immediately
-                </div>
-                <h1>Get In <span class="text-gradient">Touch</span></h1>
-                <p class="hero-subtitle">
-                    Ready to bring your ideas to life? Let's discuss your project requirements and build something amazing together.
-                </p>
-            </div>
-        </div>
-    </section>
+</style><style>
+/* Additions on top of the original design system (uses its variables) */
+.mobile-menu-btn{display:none;background:none;border:0;color:var(--gray-700);font-size:1.25rem;cursor:pointer;padding:6px 10px}
+.btn-sm{padding:.5rem 1rem;font-size:.85rem}
+.project-card{position:relative}
+@media(max-width:768px){.mobile-menu-btn{display:block}.nav-links{display:none}
+.nav-links.open{display:flex;flex-direction:column;align-items:stretch;gap:1rem;position:absolute;top:100%;left:0;right:0;background:#fff;padding:1rem 20px;border-bottom:1px solid var(--gray-300);box-shadow:0 10px 25px rgba(0,0,0,.1)}}
+.notice{background:rgba(0,102,255,.06);border-left:4px solid var(--primary);border-radius:0 12px 12px 0;padding:1rem 1.25rem;color:var(--gray-700);font-size:.9rem;margin-top:2rem}
+.notice strong{color:var(--dark)}
+.status{display:inline-block;font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:20px;margin-bottom:1rem;background:rgba(245,158,11,.15);color:#B45309}
+.status.concept{background:rgba(123,97,255,.12);color:#5B43D6}
+.cat-label{font-size:.75rem;font-weight:600;color:var(--primary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:.35rem}
+.tier-legend{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin:-2rem 0 2.5rem;font-size:.85rem;color:var(--gray-700)}
+.tech-tag.t-prod{background:rgba(16,185,129,.12);color:#047857}
+.tech-tag.t-prac{background:rgba(0,102,255,.1);color:var(--primary-dark)}
+.tech-tag.t-learn{background:rgba(245,158,11,.14);color:#B45309}
+.tech-tag:hover{background:var(--primary);color:#fff}
+.verify{display:inline-block;font-size:.7rem;font-weight:700;padding:2px 9px;border-radius:20px;margin-left:.5rem;vertical-align:middle}
+.verify.ok{background:rgba(16,185,129,.14);color:#047857}.verify.draft{background:rgba(245,158,11,.16);color:#B45309}
+.is-muted{opacity:.7;cursor:default;pointer-events:none}
+.proj-more{margin:0 0 1.25rem;font-size:.9rem;color:var(--gray-700)}
+.proj-more summary{cursor:pointer;font-weight:600;color:var(--primary)}
+.proj-more p{margin-top:.6rem}
+.arch-stack{max-width:800px;margin:0 auto;display:grid;gap:.75rem}
+.arch-layer{background:#fff;border:1px solid var(--gray-200);border-radius:12px;padding:1rem 1.25rem;color:var(--gray-700)}
+.arch-layer strong{color:var(--primary)}
+.form-status{margin-top:1rem;font-weight:500;min-height:1.4em}
+.form-status.ok{color:#047857}.form-status.err{color:#B91C1C}
+.hp-field{position:absolute;left:-9999px;height:0;overflow:hidden}
+.stats-note{color:var(--gray-600);font-size:.9rem;margin-top:1rem;text-align:center}
+.filter-container{flex-wrap:wrap}
 
-    <!-- Contact Content -->
-    <section class="container">
-        <div class="contact-grid">
-            <!-- Contact Form -->
-            <div class="contact-form">
-                <h2>Send a Message</h2>
-                <form id="contactForm">
-                    <div class="form-row">
-                        <div class="form-group required">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" class="form-control" required placeholder="Your full name">
-                        </div>
-                        <div class="form-group required">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" class="form-control" required placeholder="your.email@example.com">
-                        </div>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="subject">Subject (Optional)</label>
-                        <input type="text" id="subject" class="form-control" placeholder="Project brief or inquiry">
-                    </div>
-                    
-                    <div class="form-group required">
-                        <label for="message">Message</label>
-                        <textarea id="message" class="form-control" required placeholder="Tell me about your project requirements, timeline, and budget..."></textarea>
-                        <div class="char-counter">
-                            <span id="charCount">0</span>/500 characters
-                        </div>
-                        <div class="text-sm text-gray-600 mt-1">Brief and specific messages get faster responses</div>
-                    </div>
-                    
-                    <div class="form-submit">
-                        <button type="submit" class="btn btn-primary" style="width: 100%;">
-                            <i class="fas fa-paper-plane"></i> Send Message
-                        </button>
-                    </div>
-                </form>
-            </div>
+</style></head><body><nav class="navbar"><div class="nav-container">
+<a href="index.html" class="logo"><div class="logo-icon">SB</div><span>SAM BAQUIBILLAH</span></a>
+<div class="nav-links">
+<a href="index.html" class="nav-link">Home</a>
+<a href="projects.html" class="nav-link">Projects</a>
+<a href="resume.html" class="nav-link">Resume</a>
+<a href="contact.html" class="nav-link active">Contact</a>
+<a href="contact.html" class="btn btn-primary">Get in Touch</a></div></div></nav>
+<section class="hero"><div class="container"><div class="hero-content"><div class="availability"><i class="fas fa-circle"></i> Open to remote collaboration</div><h1>Get In <span class="text-gradient">Touch</span></h1>
+<p class="hero-subtitle">Discuss an enterprise platform, AI automation, cloud and DevOps, or a DevSecOps engagement.</p></div></div></section>
+<section class="container"><div class="contact-grid"><div class="contact-form"><h2>Send a Message</h2>
+<form id="contactForm" novalidate><div class="form-row"><div class="form-group required"><label for="name">Name</label><input type="text" id="name" name="name" class="form-control" required placeholder="Your full name" autocomplete="name"></div>
+<div class="form-group required"><label for="email">Email</label><input type="email" id="email" name="email" class="form-control" required placeholder="your.email@example.com" autocomplete="email"></div></div>
+<div class="form-group"><label for="subject">Subject (Optional)</label><input type="text" id="subject" name="subject" class="form-control" placeholder="Project brief or inquiry"></div>
+<div class="form-group required"><label for="message">Message</label><textarea id="message" name="message" class="form-control" required maxlength="500" placeholder="Tell me about your requirements and timeline..."></textarea><div class="char-counter"><span id="charCount">0</span>/500 characters</div></div>
+<div class="hp-field" aria-hidden="true"><label for="_gotcha">Leave empty</label><input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+<div class="form-submit"><button type="submit" class="btn btn-primary" style="width:100%"><i class="fas fa-paper-plane"></i> Send Message</button></div>
+<div id="formStatus" class="form-status" role="status" aria-live="polite"></div></form></div>
+<div><div class="contact-info-card"><h3>Contact Information</h3>
+<div class="contact-item"><div class="contact-icon"><i class="fas fa-envelope"></i></div><div class="contact-details"><h4>Email</h4><p>sksagor007@gmail.com</p><small>Primary contact method</small></div></div>
+<div class="contact-item"><div class="contact-icon"><i class="fas fa-phone"></i></div><div class="contact-details"><h4>Phone</h4><p>+8801670-717102</p><small>For urgent matters</small></div></div>
+<div class="contact-item"><div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div><div class="contact-details"><h4>Location</h4><p>Dhaka, Bangladesh</p><small>Remote collaboration available</small></div></div></div>
+<div class="response-card"><h3>Preferred Channels</h3><div class="response-item"><span>Project inquiries</span><span>Email</span></div><div class="response-item"><span>Urgent matters</span><span>Phone</span></div><div class="response-item"><span>Code &amp; profile</span><span>GitHub</span></div>
+<div class="availability-badge"><i class="fas fa-circle"></i><span>Open to remote collaboration</span></div></div></div></div>
+<div class="faq-section"><h2>Frequently Asked Questions</h2><div class="faq-grid"><div class="faq-card"><div class="faq-header"><div class="faq-icon"><i class="fas fa-clock"></i></div><h3>What's the typical project timeline?</h3></div><p>Depends on scope and complexity. An estimate is provided after the initial discussion.</p></div><div class="faq-card"><div class="faq-header"><div class="faq-icon"><i class="fas fa-dollar-sign"></i></div><h3>How is pricing handled?</h3></div><p>Quotes are prepared after scoping the requirements. No fixed price list is published.</p></div><div class="faq-card"><div class="faq-header"><div class="faq-icon"><i class="fas fa-file-contract"></i></div><h3>Do you sign NDAs?</h3></div><p>Yes. An NDA can be signed before discussion to protect your intellectual property and confidentiality.</p></div><div class="faq-card"><div class="faq-header"><div class="faq-icon"><i class="fas fa-handshake"></i></div><h3>How do we start?</h3></div><p>Send a short message describing your goals. I will reply by email to arrange a discussion.</p></div></div></div></section>
+<footer class="footer"><div class="container"><div class="footer-grid">
+<div class="footer-col"><h3>SAM BAQUIBILLAH</h3><p style="color:var(--gray-400);margin-bottom:1.5rem;font-size:.95rem">Senior DevOps, AI &amp; Cybersecurity Engineer building enterprise systems, AI platforms and secure cloud solutions.</p><div class="social-links"><a href="https://github.com/sam-baquibillah" target="_blank" rel="noopener" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+<a href="mailto:sksagor007@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a></div></div>
+<div class="footer-col"><h3>Quick Links</h3><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><a href="resume.html">Resume</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div class="footer-col"><h3>Explore</h3><ul class="footer-links"><li><a href="index.html#career">Career Journey</a></li><li><a href="index.html#expertise">Engineering Expertise</a></li><li><a href="index.html#architecture">Architecture</a></li><li><a href="index.html#leadership">Leadership</a></li></ul></div>
+<div class="footer-col"><h3>Contact</h3><div class="footer-contact"><p><i class="fas fa-envelope"></i> sksagor007@gmail.com</p><p><i class="fas fa-phone"></i> +8801670-717102</p><p><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</p></div></div></div>
+<div class="footer-bottom"><p>&copy; 2026 SAM BAQUIBILLAH. All rights reserved.</p></div></div></footer><script>
+/* Shared: mobile menu toggle + footer year + scroll reveal */
+(function(){
+  var nl=document.querySelector('.nav-links'),c=document.querySelector('.nav-container');
+  if(nl&&c){
+    var b=document.createElement('button');b.type='button';b.className='mobile-menu-btn';
+    b.setAttribute('aria-label','Toggle menu');b.setAttribute('aria-expanded','false');
+    b.innerHTML='<i class="fas fa-bars"></i>';c.appendChild(b);
+    b.addEventListener('click',function(){var o=nl.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+    nl.addEventListener('click',function(e){if(e.target.closest('a')){nl.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.style.opacity='1';en.target.style.transform='none';io.unobserve(en.target)}})},{threshold:.1});
+    document.querySelectorAll('.tech-card,.project-card,.service-card,.faq-card').forEach(function(el){
+      el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='opacity .5s ease,transform .5s ease';io.observe(el)});
+  }
+})();
 
-            <!-- Contact Info Sidebar -->
-            <div>
-                <div class="contact-info-card">
-                    <h3>Contact Information</h3>
-                    
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h4>Email</h4>
-                            <p>sksagor007@gmail.com</p>
-                            <small>Primary contact method</small>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h4>Phone</h4>
-                            <p>+8801670-717102</p>
-                            <small>Available for urgent projects</small>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h4>Location</h4>
-                            <p>Dhaka, Bangladesh</p>
-                            <small>Remote work available worldwide</small>
-                        </div>
-                    </div>
-                </div>
+</script><script>
+/* Contact page: character counter + real message delivery via FormSubmit (AJAX) */
+(function(){
+  var form=document.getElementById('contactForm'),msg=document.getElementById('message'),cnt=document.getElementById('charCount'),st=document.getElementById('formStatus');
+  msg.addEventListener('input',function(){if(msg.value.length>500)msg.value=msg.value.slice(0,500);cnt.textContent=msg.value.length});
+  function say(t,c){st.className='form-status '+c;st.textContent=t}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(form.elements['_gotcha'].value)return;
+    var name=form.elements.name.value.trim(),email=form.elements.email.value.trim(),subject=form.elements.subject.value.trim(),text=msg.value.trim();
+    if(!name||!email||text.length<10){say('Please fill in name, email and a message of at least 10 characters.','err');return}
+    var btn=form.querySelector('button[type="submit"]'),orig=btn.innerHTML;
+    btn.disabled=true;btn.innerHTML='<i class="fas fa-spinner fa-spin"></i> Sending...';say('Sending your message...','');
+    fetch('https://formsubmit.co/ajax/sksagor007@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({name:name,email:email,_replyto:email,_subject:subject||('Portfolio message from '+name),message:text,_template:'table'})})
+    .then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})})
+    .then(function(x){if(!x.ok||String(x.j.success)!=='true')throw new Error('failed');
+      say('Message delivered. Thank you - I will reply by email.','ok');form.reset();cnt.textContent='0'})
+    .catch(function(){st.className='form-status err';st.innerHTML='Message could not be delivered. Please email <a href="mailto:sksagor007@gmail.com">sksagor007@gmail.com</a> directly.'})
+    .then(function(){btn.disabled=false;btn.innerHTML=orig});
+  });
+})();
 
-                <div class="response-card">
-                    <h3>Response Time</h3>
-                    
-                    <div class="response-item">
-                        <span>Weekdays</span>
-                        <span>24-48h</span>
-                    </div>
-                    
-                    <div class="response-item">
-                        <span>Weekends</span>
-                        <span>48-72h</span>
-                    </div>
-                    
-                    <div class="response-item">
-                        <span>Urgent Projects</span>
-                        <span>Phone Preferred</span>
-                    </div>
-                    
-                    <div class="availability-badge">
-                        <i class="fas fa-circle"></i>
-                        <span>Currently Available for Projects</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- FAQ Section -->
-        <div class="faq-section">
-            <h2>Frequently Asked Questions</h2>
-            
-            <div class="faq-grid">
-                <div class="faq-card">
-                    <div class="faq-header">
-                        <div class="faq-icon">
-                            <i class="fas fa-clock"></i>
-                        </div>
-                        <h3>What's the typical project timeline?</h3>
-                    </div>
-                    <p>Typically 2-8 weeks depending on complexity. Small projects (2-4 weeks), medium projects (4-6 weeks), large projects (6-8+ weeks).</p>
-                </div>
-                
-                <div class="faq-card">
-                    <div class="faq-header">
-                        <div class="faq-icon">
-                            <i class="fas fa-dollar-sign"></i>
-                        </div>
-                        <h3>What's your budget range?</h3>
-                    </div>
-                    <p>Quotes provided after initial discussion based on project scope. Starting from $XXX for basic projects to $XXXX for complex solutions.</p>
-                </div>
-                
-                <div class="faq-card">
-                    <div class="faq-header">
-                        <div class="faq-icon">
-                            <i class="fas fa-file-contract"></i>
-                        </div>
-                        <h3>Do you sign NDAs?</h3>
-                    </div>
-                    <p>Yes, I can sign NDA before discussion to protect your intellectual property and project confidentiality.</p>
-                </div>
-                
-                <div class="faq-card">
-                    <div class="faq-header">
-                        <div class="faq-icon">
-                            <i class="fas fa-handshake"></i>
-                        </div>
-                        <h3>What's your availability?</h3>
-                    </div>
-                    <p>Available immediately for new projects. Currently accepting 2-3 projects per month to ensure quality delivery.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <h3>SAM BAQUIBILLAH</h3>
-                    <p style="color: var(--gray-400); margin-bottom: 1.5rem; font-size: 0.95rem;">
-                        Full Stack Developer specializing in Python/Django & modern frontend stacks with AI/ML integration.
-                    </p>
-                    <div class="social-links">
-                        <a href="https://github.com/sksagor" target="_blank" class="social-link">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://sksam.pythonanywhere.com/" target="_blank" class="social-link">
-                            <i class="fas fa-globe"></i>
-                        </a>
-                        <a href="#" class="social-link">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="footer-col">
-                    <h3>Quick Links</h3>
-                    <ul class="footer-links">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="projects.html">Projects</a></li>
-                        <li><a href="resume.html">Resume</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col">
-                    <h3>Expertise</h3>
-                    <ul class="footer-links">
-                        <li><a href="#">Python/Django/Flask</a></li>
-                        <li><a href="#">AI/ML Integration</a></li>
-                        <li><a href="#">Modern Frontend</a></li>
-                        <li><a href="#">Full Stack Dev</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col">
-                    <h3>Contact</h3>
-                    <div class="footer-contact">
-                        <p><i class="fas fa-envelope"></i> sksagor007@gmail.com</p>
-                        <p><i class="fas fa-phone"></i> +8801670-717102</p>
-                        <p><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>© 2024 SAM BAQUIBILLAH. All rights reserved. Crafted with modern web technologies.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        // Character counter
-        const messageTextarea = document.getElementById('message');
-        const charCount = document.getElementById('charCount');
-        
-        messageTextarea.addEventListener('input', function() {
-            const length = this.value.length;
-            charCount.textContent = length;
-            
-            if (length > 500) {
-                this.value = this.value.substring(0, 500);
-                charCount.textContent = 500;
-            }
-            
-            // Update color based on length
-            if (length > 450) {
-                charCount.style.color = 'var(--warning)';
-            } else if (length > 400) {
-                charCount.style.color = 'var(--gray-600)';
-            } else {
-                charCount.style.color = 'var(--gray-500)';
-            }
-        });
-
-        // Form validation and submission
-        document.getElementById('contactForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            // Get form values
-            const name = document.getElementById('name').value.trim();
-            const email = document.getElementById('email').value.trim();
-            const message = document.getElementById('message').value.trim();
-            
-            // Simple validation
-            if (!name || !email || !message) {
-                alert('Please fill in all required fields.');
-                return;
-            }
-            
-            if (message.length < 10) {
-                alert('Please provide more details in your message (at least 10 characters).');
-                return;
-            }
-            
-            // Here you would typically send the form data to a server
-            // For now, we'll just show a success message
-            
-            // Show success animation
-            const submitBtn = this.querySelector('button[type="submit"]');
-            const originalText = submitBtn.innerHTML;
-            
-            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
-            submitBtn.disabled = true;
-            
-            // Simulate API call
-            setTimeout(() => {
-                // Success message
-                submitBtn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
-                submitBtn.style.background = 'var(--success)';
-                
-                // Reset form
-                setTimeout(() => {
-                    this.reset();
-                    charCount.textContent = '0';
-                    submitBtn.innerHTML = originalText;
-                    submitBtn.disabled = false;
-                    submitBtn.style.background = '';
-                    
-                    // Show success notification
-                    showNotification('Thank you for your message! I will respond within 24-48 hours.');
-                }, 1500);
-            }, 1000);
-        });
-
-        // Show notification function
-        function showNotification(message) {
-            const notification = document.createElement('div');
-            notification.style.cssText = `
-                position: fixed;
-                top: 100px;
-                right: 20px;
-                background: var(--success);
-                color: white;
-                padding: 1rem 1.5rem;
-                border-radius: 8px;
-                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
-                z-index: 10000;
-                animation: slideIn 0.3s ease;
-                font-weight: 500;
-            `;
-            
-            notification.innerHTML = `
-                <div style="display: flex; align-items: center; gap: 10px;">
-                    <i class="fas fa-check-circle"></i>
-                    <span>${message}</span>
-                </div>
-            `;
-            
-            document.body.appendChild(notification);
-            
-            setTimeout(() => {
-                notification.style.animation = 'slideOut 0.3s ease';
-                setTimeout(() => {
-                    document.body.removeChild(notification);
-                }, 300);
-            }, 3000);
-        }
-
-        // Add keyframes for animation
-        const style = document.createElement('style');
-        style.textContent = `
-            @keyframes slideIn {
-                from { transform: translateX(100%); opacity: 0; }
-                to { transform: translateX(0); opacity: 1; }
-            }
-            @keyframes slideOut {
-                from { transform: translateX(0); opacity: 1; }
-                to { transform: translateX(100%); opacity: 0; }
-            }
-        `;
-        document.head.appendChild(style);
-
-        // Mobile menu functionality
-        document.addEventListener('DOMContentLoaded', function() {
-            const navLinks = document.querySelector('.nav-links');
-            const menuBtn = document.createElement('button');
-            menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
-            menuBtn.className = 'mobile-menu-btn';
-            menuBtn.style.cssText = `
-                display: none;
-                background: none;
-                border: none;
-                color: var(--gray-700);
-                font-size: 1.25rem;
-                cursor: pointer;
-            `;
-            
-            document.querySelector('.nav-container').appendChild(menuBtn);
-
-            function checkScreenWidth() {
-                if (window.innerWidth <= 768) {
-                    menuBtn.style.display = 'block';
-                    navLinks.style.display = 'none';
-                } else {
-                    menuBtn.style.display = 'none';
-                    navLinks.style.display = 'flex';
-                }
-            }
-
-            menuBtn.addEventListener('click', function() {
-                if (navLinks.style.display === 'flex') {
-                    navLinks.style.display = 'none';
-                } else {
-                    navLinks.style.display = 'flex';
-                    navLinks.style.flexDirection = 'column';
-                    navLinks.style.position = 'absolute';
-                    navLinks.style.top = '100%';
-                    navLinks.style.left = '0';
-                    navLinks.style.right = '0';
-                    navLinks.style.background = 'white';
-                    navLinks.style.padding = '1rem';
-                    navLinks.style.border = '1px solid var(--gray-300)';
-                    navLinks.style.borderRadius = '8px';
-                    navLinks.style.boxShadow = '0 10px 25px rgba(0, 0, 0, 0.1)';
-                }
-            });
-
-            window.addEventListener('resize', checkScreenWidth);
-            checkScreenWidth();
-        });
-    </script>
-</body>
-</html>
+</script></body></html>
