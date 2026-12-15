@@ -1,13 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects | SAM BAQUIBILLAH</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | SAM BAQUIBILLAH</title><meta name="description" content="Project explorer across eight engineering and business categories.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
             --primary: #0066FF;
             --primary-dark: #0052CC;
             --secondary: #7B61FF;
@@ -543,442 +540,195 @@
             .project-card { padding: 1.25rem; }
             .stats-section { padding: 1.5rem; }
         }
-    </style>
-</head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="logo">
-                <div class="logo-icon">SB</div>
-                <span>SAM BAQUIBILLAH</span>
-            </a>
-            <div class="nav-links">
-                <a href="index.html" class="nav-link">Home</a>
-                <a href="projects.html" class="nav-link active">Projects</a>
-                <a href="resume.html" class="nav-link">Resume</a>
-                <a href="contact.html" class="nav-link">Contact</a>
-                <a href="contact.html" class="btn btn-primary">Hire Me</a>
-            </div>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="availability">
-                    <i class="fas fa-circle"></i>
-                    Available Immediately
-                </div>
-                <h1>Project <span class="text-gradient">Portfolio</span></h1>
-                <p class="hero-subtitle">
-                    20+ full-stack projects delivering 40% performance improvements and 45% traffic growth
-                </p>
-            </div>
-        </div>
-    </section>
+</style><style>
+/* Additions on top of the original design system (uses its variables) */
+.mobile-menu-btn{display:none;background:none;border:0;color:var(--gray-700);font-size:1.25rem;cursor:pointer;padding:6px 10px}
+.btn-sm{padding:.5rem 1rem;font-size:.85rem}
+.project-card{position:relative}
+@media(max-width:768px){.mobile-menu-btn{display:block}.nav-links{display:none}
+.nav-links.open{display:flex;flex-direction:column;align-items:stretch;gap:1rem;position:absolute;top:100%;left:0;right:0;background:#fff;padding:1rem 20px;border-bottom:1px solid var(--gray-300);box-shadow:0 10px 25px rgba(0,0,0,.1)}}
+.notice{background:rgba(0,102,255,.06);border-left:4px solid var(--primary);border-radius:0 12px 12px 0;padding:1rem 1.25rem;color:var(--gray-700);font-size:.9rem;margin-top:2rem}
+.notice strong{color:var(--dark)}
+.status{display:inline-block;font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:20px;margin-bottom:1rem;background:rgba(245,158,11,.15);color:#B45309}
+.status.concept{background:rgba(123,97,255,.12);color:#5B43D6}
+.cat-label{font-size:.75rem;font-weight:600;color:var(--primary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:.35rem}
+.tier-legend{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin:-2rem 0 2.5rem;font-size:.85rem;color:var(--gray-700)}
+.tech-tag.t-prod{background:rgba(16,185,129,.12);color:#047857}
+.tech-tag.t-prac{background:rgba(0,102,255,.1);color:var(--primary-dark)}
+.tech-tag.t-learn{background:rgba(245,158,11,.14);color:#B45309}
+.tech-tag:hover{background:var(--primary);color:#fff}
+.verify{display:inline-block;font-size:.7rem;font-weight:700;padding:2px 9px;border-radius:20px;margin-left:.5rem;vertical-align:middle}
+.verify.ok{background:rgba(16,185,129,.14);color:#047857}.verify.draft{background:rgba(245,158,11,.16);color:#B45309}
+.is-muted{opacity:.7;cursor:default;pointer-events:none}
+.proj-more{margin:0 0 1.25rem;font-size:.9rem;color:var(--gray-700)}
+.proj-more summary{cursor:pointer;font-weight:600;color:var(--primary)}
+.proj-more p{margin-top:.6rem}
+.arch-stack{max-width:800px;margin:0 auto;display:grid;gap:.75rem}
+.arch-layer{background:#fff;border:1px solid var(--gray-200);border-radius:12px;padding:1rem 1.25rem;color:var(--gray-700)}
+.arch-layer strong{color:var(--primary)}
+.form-status{margin-top:1rem;font-weight:500;min-height:1.4em}
+.form-status.ok{color:#047857}.form-status.err{color:#B91C1C}
+.hp-field{position:absolute;left:-9999px;height:0;overflow:hidden}
+.stats-note{color:var(--gray-600);font-size:.9rem;margin-top:1rem;text-align:center}
+.filter-container{flex-wrap:wrap}
 
-    <!-- Filter Buttons -->
-    <section class="container">
-        <div class="filter-container">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="ai">AI/ML</button>
-            <button class="filter-btn" data-filter="django">Django</button>
-            <button class="filter-btn" data-filter="fastapi">FastAPI</button>
-            <button class="filter-btn" data-filter="react">React</button>
-            <button class="filter-btn" data-filter="vue">Vue.js</button>
-            <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
-        </div>
-    </section>
+</style></head><body><nav class="navbar"><div class="nav-container">
+<a href="index.html" class="logo"><div class="logo-icon">SB</div><span>SAM BAQUIBILLAH</span></a>
+<div class="nav-links">
+<a href="index.html" class="nav-link">Home</a>
+<a href="projects.html" class="nav-link active">Projects</a>
+<a href="resume.html" class="nav-link">Resume</a>
+<a href="contact.html" class="nav-link">Contact</a>
+<a href="contact.html" class="btn btn-primary">Get in Touch</a></div></div></nav>
+<section class="hero"><div class="container"><div class="hero-content"><h1>Project <span class="text-gradient">Explorer</span></h1>
+<p class="hero-subtitle">13 portfolio entries across eight categories: prototypes and concept designs, each labeled with its real status.</p></div></div></section>
+<section class="container"><div class="filter-container"><button class="filter-btn active" data-filter="all">All</button><button class="filter-btn" data-filter="c0">AI &amp; Agentic Systems</button><button class="filter-btn" data-filter="c1">Enterprise SaaS Platforms</button><button class="filter-btn" data-filter="c2">Cloud &amp; DevOps</button><button class="filter-btn" data-filter="c3">Cybersecurity &amp; DevSecOps</button><button class="filter-btn" data-filter="c4">Government &amp; GovTech</button><button class="filter-btn" data-filter="c5">Data &amp; Intelligence</button><button class="filter-btn" data-filter="c6">Automation &amp; Integration</button><button class="filter-btn" data-filter="c7">Digital Commerce &amp; Platforms</button></div></section>
+<section class="container"><div class="projects-grid"><div class="project-card" data-category="c0"><div class="status">Prototype</div>
+<div class="cat-label">AI &amp; Agentic Systems</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-brain"></i></div><div><h3>Private AI Platform</h3></div></div>
+<p class="project-description">Self-hosted LLM and RAG environment for working with private data.</p>
+<div class="project-tags"><span class="project-tag">Ollama</span><span class="project-tag">RAG</span><span class="project-tag">Vector DB</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Web UI, API gateway, retrieval service, vector index and local model runtime, all inside a private network.</p>
+<p><strong>Technical overview:</strong> Status: Prototype. Category: AI &amp; Agentic Systems. Technologies: Ollama, RAG, Vector DB. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div><div class="project-card" data-category="c0"><div class="status concept">Concept / Planning</div>
+<div class="cat-label">AI &amp; Agentic Systems</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-robot"></i></div><div><h3>Enterprise AI Agent &amp; Automation Platform</h3></div></div>
+<p class="project-description">Orchestrated agents with approval steps and audit trails.</p>
+<div class="project-tags"><span class="project-tag">LangGraph</span><span class="project-tag">MCP</span><span class="project-tag">n8n</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Agent orchestrator, tool connectors (MCP), human approval queue, audit log and secrets vault.</p>
+<p><strong>Technical overview:</strong> Status: Concept / Planning. Category: AI &amp; Agentic Systems. Technologies: LangGraph, MCP, n8n. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div><div class="project-card" data-category="c1"><div class="status">Prototype</div>
+<div class="cat-label">Enterprise SaaS Platforms</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-briefcase"></i></div><div><h3>SME Management System</h3></div></div>
+<p class="project-description">Business operations suite for small and medium enterprises.</p>
+<div class="project-tags"><span class="project-tag">Django</span><span class="project-tag">PostgreSQL</span><span class="project-tag">Redis</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Modular web app: auth and roles, business modules, relational store, cache and background workers.</p>
+<p><strong>Technical overview:</strong> Status: Prototype. Category: Enterprise SaaS Platforms. Technologies: Django, PostgreSQL, Redis. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div><div class="project-card" data-category="c1"><div class="status">Prototype</div>
+<div class="cat-label">Enterprise SaaS Platforms</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-layer-group"></i></div><div><h3>IPTMS</h3></div></div>
+<p class="project-description">Management platform. Full name and scope to be confirmed.</p>
+<div class="project-tags"><span class="project-tag">Web App</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Role-based web interface over a relational data layer. Details to be confirmed.</p>
+<p><strong>Technical overview:</strong> Status: Prototype. Category: Enterprise SaaS Platforms. Technologies: Web App. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div><div class="project-card" data-category="c1"><div class="status">Prototype</div>
+<div class="cat-label">Enterprise SaaS Platforms</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-building"></i></div><div><h3>Property Intelligence Platform</h3></div></div>
+<p class="project-description">Property data and analytics platform.</p>
+<div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">PostgreSQL</span><span class="project-tag">Analytics</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Data ingestion, relational store, analytics service and dashboard interface.</p>
+<p><strong>Technical overview:</strong> Status: Prototype. Category: Enterprise SaaS Platforms. Technologies: Python, PostgreSQL, Analytics. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div><div class="project-card" data-category="c2"><div class="status">Prototype</div>
+<div class="cat-label">Cloud &amp; DevOps</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-cloud"></i></div><div><h3>Centralized Cloud Management</h3></div></div>
+<p class="project-description">Single control plane for multi-cloud resources, cost and access.</p>
+<div class="project-tags"><span class="project-tag">Docker</span><span class="project-tag">Terraform</span><span class="project-tag">Monitoring</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Dashboard and API over provider connectors, inventory store, policy checks and monitoring.</p>
+<p><strong>Technical overview:</strong> Status: Prototype. Category: Cloud &amp; DevOps. Technologies: Docker, Terraform, Monitoring. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div><div class="project-card" data-category="c3"><div class="status concept">Concept / Planning</div>
+<div class="cat-label">Cybersecurity &amp; DevSecOps</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-shield-halved"></i></div><div><h3>DevSecOps CI/CD Security Automation Platform</h3></div></div>
+<p class="project-description">Delivery pipeline with automated scanning gates and policy checks.</p>
+<div class="project-tags"><span class="project-tag">GitHub Actions</span><span class="project-tag">Trivy</span><span class="project-tag">SAST/DAST</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Pipeline stages: build, dependency and image scan, SAST/DAST, policy gate, deploy and report.</p>
+<p><strong>Technical overview:</strong> Status: Concept / Planning. Category: Cybersecurity &amp; DevSecOps. Technologies: GitHub Actions, Trivy, SAST/DAST. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div><div class="project-card" data-category="c3"><div class="status concept">Concept / Planning</div>
+<div class="cat-label">Cybersecurity &amp; DevSecOps</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-user-shield"></i></div><div><h3>AI-Powered Cybersecurity Operations Center</h3></div></div>
+<p class="project-description">SOC console combining alert triage with AI assistance.</p>
+<div class="project-tags"><span class="project-tag">Security Monitoring</span><span class="project-tag">AI</span><span class="project-tag">Dashboards</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Log and alert intake, correlation, AI-assisted triage view, case tracking and audit trail.</p>
+<p><strong>Technical overview:</strong> Status: Concept / Planning. Category: Cybersecurity &amp; DevSecOps. Technologies: Security Monitoring, AI, Dashboards. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div><div class="project-card" data-category="c4"><div class="status concept">Concept / Planning</div>
+<div class="cat-label">Government &amp; GovTech</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-landmark"></i></div><div><h3>Government Centralized Information Management Platform</h3></div></div>
+<p class="project-description">Central records and service platform for public-sector use.</p>
+<div class="project-tags"><span class="project-tag">Django</span><span class="project-tag">IAM</span><span class="project-tag">PostgreSQL</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Identity and access layer, records services, document store, audit logging and reporting.</p>
+<p><strong>Technical overview:</strong> Status: Concept / Planning. Category: Government &amp; GovTech. Technologies: Django, IAM, PostgreSQL. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div><div class="project-card" data-category="c5"><div class="status">Prototype</div>
+<div class="cat-label">Data &amp; Intelligence</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-chart-line"></i></div><div><h3>Sentinel Trend Intelligence</h3></div></div>
+<p class="project-description">Trend and signal intelligence dashboard.</p>
+<div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">FastAPI</span><span class="project-tag">Dashboard</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Collectors, processing pipeline, API service and dashboard interface.</p>
+<p><strong>Technical overview:</strong> Status: Prototype. Category: Data &amp; Intelligence. Technologies: Python, FastAPI, Dashboard. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div><div class="project-card" data-category="c6"><div class="status">Prototype</div>
+<div class="cat-label">Automation &amp; Integration</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-bolt"></i></div><div><h3>AI Automation Agency</h3></div></div>
+<p class="project-description">Agency presence and workflows for AI-driven business automation.</p>
+<div class="project-tags"><span class="project-tag">n8n</span><span class="project-tag">LLM</span><span class="project-tag">APIs</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Workflow engine, API integrations, LLM calls and notification channels.</p>
+<p><strong>Technical overview:</strong> Status: Prototype. Category: Automation &amp; Integration. Technologies: n8n, LLM, APIs. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div><div class="project-card" data-category="c7"><div class="status">Prototype</div>
+<div class="cat-label">Digital Commerce &amp; Platforms</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-palette"></i></div><div><h3>Vector Art Hub</h3></div></div>
+<p class="project-description">Marketplace for vector art assets.</p>
+<div class="project-tags"><span class="project-tag">Django</span><span class="project-tag">E-commerce</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Catalog, search, cart and checkout flow, asset delivery and admin console.</p>
+<p><strong>Technical overview:</strong> Status: Prototype. Category: Digital Commerce &amp; Platforms. Technologies: Django, E-commerce. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div><div class="project-card" data-category="c7"><div class="status">Prototype</div>
+<div class="cat-label">Digital Commerce &amp; Platforms</div>
+<div class="project-header"><div class="project-icon"><i class="fas fa-store"></i></div><div><h3>Pixsgell</h3></div></div>
+<p class="project-description">Digital media selling platform.</p>
+<div class="project-tags"><span class="project-tag">E-commerce</span><span class="project-tag">Web App</span></div>
+<details class="proj-more"><summary>Architecture &amp; Technical Overview</summary>
+<p><strong>Architecture (conceptual):</strong> Storefront, catalog, order flow and seller admin.</p>
+<p><strong>Technical overview:</strong> Status: Prototype. Category: Digital Commerce &amp; Platforms. Technologies: E-commerce, Web App. Role and implementation details: to be verified before publishing.</p></details>
+<div class="project-links"><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-eye"></i> HTML demo: planned</span><span class="btn btn-outline btn-sm is-muted"><i class="fas fa-lock"></i> Source code: private</span></div></div></div><div class="notice"><strong>Project Demonstration Notice.</strong> N.B. This is a frontend-only HTML demonstration created to showcase the project's interface, design and user experience. The original application source code, backend implementation, proprietary business logic, infrastructure configurations and production data remain private for intellectual property and security purposes.</div>
+<div class="stats-section"><h3>Status Summary</h3><div class="stats-grid">
+<div class="stat-item"><div class="stat-number blue">9</div><div class="stat-label">Prototype</div></div>
+<div class="stat-item"><div class="stat-number purple">4</div><div class="stat-label">Concept / Planning</div></div>
+<div class="stat-item"><div class="stat-number green">0</div><div class="stat-label">Live (none verified yet)</div></div>
+<div class="stat-item"><div class="stat-number orange">8</div><div class="stat-label">Categories</div></div></div>
+<p class="stats-note">Statuses will be updated to Live, Completed or In Development only after verification.</p></div>
+<div class="view-all"><a href="contact.html" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Discuss a Project</a></div></section>
+<footer class="footer"><div class="container"><div class="footer-grid">
+<div class="footer-col"><h3>SAM BAQUIBILLAH</h3><p style="color:var(--gray-400);margin-bottom:1.5rem;font-size:.95rem">Senior DevOps, AI &amp; Cybersecurity Engineer building enterprise systems, AI platforms and secure cloud solutions.</p><div class="social-links"><a href="https://github.com/sam-baquibillah" target="_blank" rel="noopener" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+<a href="mailto:sksagor007@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a></div></div>
+<div class="footer-col"><h3>Quick Links</h3><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><a href="resume.html">Resume</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div class="footer-col"><h3>Explore</h3><ul class="footer-links"><li><a href="index.html#career">Career Journey</a></li><li><a href="index.html#expertise">Engineering Expertise</a></li><li><a href="index.html#architecture">Architecture</a></li><li><a href="index.html#leadership">Leadership</a></li></ul></div>
+<div class="footer-col"><h3>Contact</h3><div class="footer-contact"><p><i class="fas fa-envelope"></i> sksagor007@gmail.com</p><p><i class="fas fa-phone"></i> +8801670-717102</p><p><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</p></div></div></div>
+<div class="footer-bottom"><p>&copy; 2026 SAM BAQUIBILLAH. All rights reserved.</p></div></div></footer><script>
+/* Shared: mobile menu toggle + footer year + scroll reveal */
+(function(){
+  var nl=document.querySelector('.nav-links'),c=document.querySelector('.nav-container');
+  if(nl&&c){
+    var b=document.createElement('button');b.type='button';b.className='mobile-menu-btn';
+    b.setAttribute('aria-label','Toggle menu');b.setAttribute('aria-expanded','false');
+    b.innerHTML='<i class="fas fa-bars"></i>';c.appendChild(b);
+    b.addEventListener('click',function(){var o=nl.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+    nl.addEventListener('click',function(e){if(e.target.closest('a')){nl.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.style.opacity='1';en.target.style.transform='none';io.unobserve(en.target)}})},{threshold:.1});
+    document.querySelectorAll('.tech-card,.project-card,.service-card,.faq-card').forEach(function(el){
+      el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='opacity .5s ease,transform .5s ease';io.observe(el)});
+  }
+})();
 
-    <!-- Projects Grid -->
-    <section class="container">
-        <div class="projects-grid">
-            <!-- Project 1 -->
-            <div class="project-card" data-category="ai fastapi react">
-                <div class="project-badge">Top Pick</div>
-                <div class="project-header">
-                    <div class="project-icon">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <div>
-                        <h3>AI Sentiment Analysis Platform</h3>
-                        <p class="project-subtitle">Real-time AI-powered sentiment analysis</p>
-                    </div>
-                </div>
-                <p class="project-description">
-                    Analyze sentiment from Twitter/X posts, news headlines, and product reviews with AI-powered scoring and real-time dashboards.
-                </p>
-                <div class="project-tags">
-                    <span class="project-tag">FastAPI</span>
-                    <span class="project-tag">React</span>
-                    <span class="project-tag">HuggingFace</span>
-                    <span class="project-tag">PostgreSQL</span>
-                    <span class="project-tag">Redis</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/sksagor/sentiment-analysis" target="_blank" class="btn btn-outline btn-sm">
-                        <i class="fab fa-github"></i> Code
-                    </a>
-                    <a href="#" class="btn btn-primary btn-sm">
-                        <i class="fas fa-external-link-alt"></i> Live Demo
-                    </a>
-                </div>
-            </div>
+</script><script>
+/* Projects page: category filter */
+(function(){
+  var btns=document.querySelectorAll('.filter-btn'),cards=document.querySelectorAll('.project-card');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.classList.remove('active')});b.classList.add('active');
+    var f=b.getAttribute('data-filter');
+    cards.forEach(function(c){c.style.display=(f==='all'||c.getAttribute('data-category')===f)?'':'none'});
+  })});
+})();
 
-            <!-- Project 2 -->
-            <div class="project-card" data-category="ai fastapi ml">
-                <div class="project-header">
-                    <div class="project-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <div>
-                        <h3>Crypto Price Prediction System</h3>
-                        <p class="project-subtitle">ML-powered crypto analytics</p>
-                    </div>
-                </div>
-                <p class="project-description">
-                    ML-powered crypto analytics with live price tracking, prediction models, and interactive dashboards for cryptocurrency analysis.
-                </p>
-                <div class="project-tags">
-                    <span class="project-tag">FastAPI</span>
-                    <span class="project-tag">Pandas</span>
-                    <span class="project-tag">ML</span>
-                    <span class="project-tag">Chart.js</span>
-                    <span class="project-tag">CoinGecko API</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/sksagor/crypto-prediction" target="_blank" class="btn btn-outline btn-sm">
-                        <i class="fab fa-github"></i> Code
-                    </a>
-                    <a href="#" class="btn btn-primary btn-sm">
-                        <i class="fas fa-external-link-alt"></i> Live Demo
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="project-card" data-category="fastapi seo">
-                <div class="project-header">
-                    <div class="project-icon">
-                        <i class="fas fa-search"></i>
-                    </div>
-                    <div>
-                        <h3>SEO Rank Tracker & Analyzer</h3>
-                        <p class="project-subtitle">Comprehensive SEO analysis tool</p>
-                    </div>
-                </div>
-                <p class="project-description">
-                    Track Google rankings, monitor keywords, and analyze competitor SEO with detailed dashboards and automated reporting.
-                </p>
-                <div class="project-tags">
-                    <span class="project-tag">FastAPI</span>
-                    <span class="project-tag">SERP API</span>
-                    <span class="project-tag">Dashboard</span>
-                    <span class="project-tag">SEO</span>
-                    <span class="project-tag">PostgreSQL</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/sksagor/seo-tracker" target="_blank" class="btn btn-outline btn-sm">
-                        <i class="fab fa-github"></i> Code
-                    </a>
-                    <a href="#" class="btn btn-primary btn-sm">
-                        <i class="fas fa-external-link-alt"></i> Live Demo
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 4 -->
-            <div class="project-card" data-category="django react">
-                <div class="project-header">
-                    <div class="project-icon">
-                        <i class="fas fa-chart-bar"></i>
-                    </div>
-                    <div>
-                        <h3>Django SaaS Uptime Monitor</h3>
-                        <p class="project-subtitle">Website performance tracking</p>
-                    </div>
-                </div>
-                <p class="project-description">
-                    Automated website performance & SEO tracking system with real-time monitoring, analytics dashboards, and automated alerts.
-                </p>
-                <div class="project-tags">
-                    <span class="project-tag">Django</span>
-                    <span class="project-tag">React</span>
-                    <span class="project-tag">PostgreSQL</span>
-                    <span class="project-tag">Celery</span>
-                    <span class="project-tag">Redis</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/sksagor/uptime-monitor" target="_blank" class="btn btn-outline btn-sm">
-                        <i class="fab fa-github"></i> Code
-                    </a>
-                    <a href="#" class="btn btn-primary btn-sm">
-                        <i class="fas fa-external-link-alt"></i> Live Demo
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 5 -->
-            <div class="project-card" data-category="django react ecommerce">
-                <div class="project-header">
-                    <div class="project-icon">
-                        <i class="fas fa-store"></i>
-                    </div>
-                    <div>
-                        <h3>Online Marketplace</h3>
-                        <p class="project-subtitle">Full-featured e-commerce platform</p>
-                    </div>
-                </div>
-                <p class="project-description">
-                    Django e-commerce platform with modern UI, robust backend, payment integration, inventory management, and admin dashboard.
-                </p>
-                <div class="project-tags">
-                    <span class="project-tag">Django</span>
-                    <span class="project-tag">React</span>
-                    <span class="project-tag">PostgreSQL</span>
-                    <span class="project-tag">Stripe</span>
-                    <span class="project-tag">Celery</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/sksagor/online-marketplace" target="_blank" class="btn btn-outline btn-sm">
-                        <i class="fab fa-github"></i> Code
-                    </a>
-                    <a href="#" class="btn btn-primary btn-sm">
-                        <i class="fas fa-external-link-alt"></i> Live Demo
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 6 -->
-            <div class="project-card" data-category="fastapi auth">
-                <div class="project-header">
-                    <div class="project-icon">
-                        <i class="fas fa-lock"></i>
-                    </div>
-                    <div>
-                        <h3>SaaS Authentication System</h3>
-                        <p class="project-subtitle">Production-ready authentication</p>
-                    </div>
-                </div>
-                <p class="project-description">
-                    Production-ready JWT authentication with OAuth login, role-based access control, and secure API endpoints for SaaS applications.
-                </p>
-                <div class="project-tags">
-                    <span class="project-tag">FastAPI</span>
-                    <span class="project-tag">JWT</span>
-                    <span class="project-tag">OAuth2</span>
-                    <span class="project-tag">PostgreSQL</span>
-                    <span class="project-tag">Docker</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://github.com/sksagor/auth-system" target="_blank" class="btn btn-outline btn-sm">
-                        <i class="fab fa-github"></i> Code
-                    </a>
-                    <a href="#" class="btn btn-primary btn-sm">
-                        <i class="fas fa-external-link-alt"></i> Live Demo
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Stats Section -->
-        <div class="stats-section">
-            <h3>Project Impact</h3>
-            <div class="stats-grid">
-                <div class="stat-item">
-                    <div class="stat-number blue">50+</div>
-                    <div class="stat-label">Projects Completed</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number green">40%</div>
-                    <div class="stat-label">Performance Improvement</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number purple">45%</div>
-                    <div class="stat-label">Traffic Growth</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number orange">100%</div>
-                    <div class="stat-label">Client Satisfaction</div>
-                </div>
-            </div>
-        </div>
-
-        <!-- View All Button -->
-        <div class="view-all">
-            <a href="contact.html" class="btn btn-primary">
-                <i class="fas fa-rocket"></i> Start Your Project
-            </a>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <h3>SAM BAQUIBILLAH</h3>
-                    <p style="color: var(--gray-400); margin-bottom: 1.5rem; font-size: 0.95rem;">
-                        Full Stack Developer specializing in Python/Django & modern frontend stacks with AI/ML integration.
-                    </p>
-                    <div class="social-links">
-                        <a href="https://github.com/sksagor" target="_blank" class="social-link">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://sksam.pythonanywhere.com/" target="_blank" class="social-link">
-                            <i class="fas fa-globe"></i>
-                        </a>
-                        <a href="#" class="social-link">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="footer-col">
-                    <h3>Quick Links</h3>
-                    <ul class="footer-links">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="projects.html">Projects</a></li>
-                        <li><a href="resume.html">Resume</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col">
-                    <h3>Expertise</h3>
-                    <ul class="footer-links">
-                        <li><a href="#">Python/Django/Flask</a></li>
-                        <li><a href="#">AI/ML Integration</a></li>
-                        <li><a href="#">Modern Frontend</a></li>
-                        <li><a href="#">Full Stack Dev</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col">
-                    <h3>Contact</h3>
-                    <div class="footer-contact">
-                        <p><i class="fas fa-envelope"></i> sksagor007@gmail.com</p>
-                        <p><i class="fas fa-phone"></i> +8801670-717102</p>
-                        <p><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>© 2024 SAM BAQUIBILLAH. All rights reserved. Crafted with modern web technologies.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        // Filter Projects
-        document.addEventListener('DOMContentLoaded', function() {
-            const filterBtns = document.querySelectorAll('.filter-btn');
-            const projectCards = document.querySelectorAll('.project-card');
-            
-            filterBtns.forEach(btn => {
-                btn.addEventListener('click', function() {
-                    // Remove active class from all buttons
-                    filterBtns.forEach(b => b.classList.remove('active'));
-                    
-                    // Add active class to clicked button
-                    this.classList.add('active');
-                    
-                    const filter = this.getAttribute('data-filter');
-                    
-                    // Show/hide projects based on filter
-                    projectCards.forEach(card => {
-                        const categories = card.getAttribute('data-category');
-                        
-                        if (filter === 'all' || categories.includes(filter)) {
-                            card.style.display = 'block';
-                            setTimeout(() => {
-                                card.style.opacity = '1';
-                                card.style.transform = 'translateY(0)';
-                            }, 10);
-                        } else {
-                            card.style.opacity = '0';
-                            card.style.transform = 'translateY(20px)';
-                            setTimeout(() => {
-                                card.style.display = 'none';
-                            }, 300);
-                        }
-                    });
-                });
-            });
-
-            // Animation on scroll
-            const observerOptions = {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            };
-
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.style.opacity = '1';
-                        entry.target.style.transform = 'translateY(0)';
-                    }
-                });
-            }, observerOptions);
-
-            // Animate project cards on scroll
-            projectCards.forEach(card => {
-                card.style.opacity = '0';
-                card.style.transform = 'translateY(20px)';
-                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-                observer.observe(card);
-            });
-
-            // Mobile menu functionality
-            const navLinks = document.querySelector('.nav-links');
-            const menuBtn = document.createElement('button');
-            menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
-            menuBtn.className = 'mobile-menu-btn';
-            menuBtn.style.cssText = `
-                display: none;
-                background: none;
-                border: none;
-                color: var(--gray-700);
-                font-size: 1.25rem;
-                cursor: pointer;
-            `;
-            
-            document.querySelector('.nav-container').appendChild(menuBtn);
-
-            function checkScreenWidth() {
-                if (window.innerWidth <= 768) {
-                    menuBtn.style.display = 'block';
-                    navLinks.style.display = 'none';
-                } else {
-                    menuBtn.style.display = 'none';
-                    navLinks.style.display = 'flex';
-                }
-            }
-
-            menuBtn.addEventListener('click', function() {
-                if (navLinks.style.display === 'flex') {
-                    navLinks.style.display = 'none';
-                } else {
-                    navLinks.style.display = 'flex';
-                    navLinks.style.flexDirection = 'column';
-                    navLinks.style.position = 'absolute';
-                    navLinks.style.top = '100%';
-                    navLinks.style.left = '0';
-                    navLinks.style.right = '0';
-                    navLinks.style.background = 'white';
-                    navLinks.style.padding = '1rem';
-                    navLinks.style.border = '1px solid var(--gray-300)';
-                    navLinks.style.borderRadius = '8px';
-                    navLinks.style.boxShadow = '0 10px 25px rgba(0, 0, 0, 0.1)';
-                }
-            });
-
-            window.addEventListener('resize', checkScreenWidth);
-            checkScreenWidth();
-        });
-    </script>
-</body>
-</html>
+</script></body></html>
