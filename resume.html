@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        * { font-family: 'Inter', sans-serif; }
+* { font-family: 'Inter', sans-serif; }
         .nav-active { color: #3b82f6; border-bottom: 2px solid #3b82f6; }
         .resume-section { page-break-inside: avoid; }
         .print-only { display: none; }
@@ -17,273 +17,42 @@
             .print-only { display: block; }
             body { font-size: 12px; }
         }
-    </style>
+
+</style>
 </head>
 <body class="bg-gray-50">
     <!-- Navigation -->
-    <nav class="sticky top-0 bg-white shadow-sm z-50 no-print">
-        <div class="container mx-auto px-4">
-            <div class="flex justify-between items-center h-16">
-                <div class="flex items-center">
-                    <a href="index.html" class="text-xl font-bold text-gray-800"><span class="text-blue-600">SAM</span>BAQUIBILLAH</a>
-                </div>
-                <div class="hidden md:flex space-x-8">
-                    <a href="index.html" class="font-medium text-gray-700 hover:text-blue-600 py-2">Home</a>
-                    <a href="projects.html" class="font-medium text-gray-700 hover:text-blue-600 py-2">Projects</a>
-                    <a href="resume.html" class="font-medium text-blue-600 py-2 border-b-2 border-blue-600">Resume</a>
-                    <a href="contact.html" class="font-medium text-gray-700 hover:text-blue-600 py-2">Contact</a>
-                </div>
-                <div class="flex items-center space-x-4">
-                    <button onclick="window.print()" class="px-4 py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-300 font-medium">
-                        <i class="fas fa-print mr-2"></i> Print
-                    </button>
-                    <div class="md:hidden">
-                        <button id="menuBtn" class="text-gray-700">
-                            <i class="fas fa-bars text-xl"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-            <!-- Mobile Menu -->
-            <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
-                <div class="flex flex-col py-2">
-                    <a href="index.html" class="px-4 py-3 font-medium text-gray-700 hover:bg-blue-50">Home</a>
-                    <a href="projects.html" class="px-4 py-3 font-medium text-gray-700 hover:bg-blue-50">Projects</a>
-                    <a href="resume.html" class="px-4 py-3 font-medium text-blue-600 bg-blue-50">Resume</a>
-                    <a href="contact.html" class="px-4 py-3 font-medium text-gray-700 hover:bg-blue-50">Contact</a>
-                </div>
-            </div>
-        </div>
-    </nav>
+<nav class="sticky top-0 bg-white shadow-sm z-50 no-print"><div class="container mx-auto px-4"><div class="flex justify-between items-center h-16">
+<div class="flex items-center"><a href="index.html" class="text-xl font-bold text-gray-800"><span class="text-blue-600">SAM</span>BAQUIBILLAH</a></div>
+<div class="hidden md:flex space-x-8"><a href="index.html" class="font-medium text-gray-700 hover:text-blue-600 py-2">Home</a><a href="projects.html" class="font-medium text-gray-700 hover:text-blue-600 py-2">Projects</a><a href="resume.html" class="font-medium text-blue-600 py-2 border-b-2 border-blue-600">Resume</a><a href="contact.html" class="font-medium text-gray-700 hover:text-blue-600 py-2">Contact</a></div>
+<div class="flex items-center space-x-4"><button onclick="window.print()" class="px-4 py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-300 font-medium"><i class="fas fa-print mr-2"></i> Print / PDF</button>
+<div class="md:hidden"><button id="menuBtn" class="text-gray-700" aria-label="Toggle menu" aria-expanded="false"><i class="fas fa-bars text-xl"></i></button></div></div></div>
+<div id="mobileMenu" class="hidden md:hidden bg-white border-t"><div class="flex flex-col py-2"><a href="index.html" class="px-4 py-3 font-medium text-gray-700 hover:bg-blue-50">Home</a><a href="projects.html" class="px-4 py-3 font-medium text-gray-700 hover:bg-blue-50">Projects</a><a href="resume.html" class="px-4 py-3 font-medium text-blue-600 bg-blue-50">Resume</a><a href="contact.html" class="px-4 py-3 font-medium text-gray-700 hover:bg-blue-50">Contact</a></div></div></div></nav>
+<section class="py-8"><div class="container mx-auto px-4">
+<div class="bg-white rounded-xl shadow-sm p-6 mb-6"><div class="flex flex-col md:flex-row justify-between items-start"><div>
+<h1 class="text-3xl font-bold text-gray-900">SAM BAQUIBILLAH (SAGOR)</h1>
+<h2 class="text-xl text-gray-700 mt-2">Senior DevOps, AI &amp; Cybersecurity Engineer</h2>
+<div class="flex flex-wrap gap-4 mt-4 text-gray-600"><div class="flex items-center"><i class="fas fa-map-marker-alt mr-2"></i> Dhaka, Bangladesh</div><div class="flex items-center"><i class="fas fa-envelope mr-2"></i> sksagor007@gmail.com</div><div class="flex items-center"><i class="fas fa-phone mr-2"></i> +8801670-717102</div></div></div>
+<div class="mt-4 md:mt-0"><div class="inline-flex items-center px-3 py-1 bg-blue-100 text-blue-700 rounded-full font-medium"><i class="fas fa-circle text-blue-500 mr-2"></i> Open to remote collaboration</div></div></div>
+<div class="flex flex-wrap gap-3 mt-6"><a href="https://github.com/sam-baquibillah" target="_blank" rel="noopener" class="flex items-center text-gray-600 hover:text-gray-900"><i class="fab fa-github mr-2"></i> github.com/sam-baquibillah</a></div></div>
+<div class="flex flex-col lg:flex-row gap-6"><div class="lg:w-2/3">
+<div class="resume-section bg-white rounded-xl shadow-sm p-6 mb-6"><h3 class="text-xl font-bold text-blue-600 mb-4 flex items-center"><i class="fas fa-user-tie mr-3"></i> PROFESSIONAL SUMMARY</h3>
+<p class="text-gray-700 leading-relaxed">Senior DevOps, AI and Cybersecurity Engineer focused on enterprise systems, AI and agentic platforms, centralized cloud and DevOps, DevSecOps and GovTech. Background in Python web development (Django, Flask, FastAPI) with modern frontend stacks.</p></div>
+<div class="resume-section bg-white rounded-xl shadow-sm p-6 mb-6"><h3 class="text-xl font-bold text-blue-600 mb-4 flex items-center"><i class="fas fa-briefcase mr-3"></i> CAREER TIMELINE · 2012–2026</h3>
+<p class="text-sm text-gray-500 mb-4">Deploma in IT</p>
+<div class="mb-5"><div class="flex justify-between items-start flex-wrap gap-1"><h4 class="text-lg font-bold">Technical education begins<span class="ml-2 text-xs px-2 py-0.5 rounded-full bg-amber-100 text-amber-700 font-medium">Draft · to verify</span></h4><span class="text-gray-600 font-medium">2012</span></div><p class="text-gray-700 mt-1">Computer Science study, 2012–2016, as listed on the earlier resume. Institution name to be confirmed.</p></div><div class="mb-5"><div class="flex justify-between items-start flex-wrap gap-1"><h4 class="text-lg font-bold">Freelance / contract full-stack development<span class="ml-2 text-xs px-2 py-0.5 rounded-full bg-green-100 text-green-700 font-medium">Confirmed</span></h4><span class="text-gray-600 font-medium">2016 – Present</span></div><p class="text-gray-700 mt-1">Django, Flask, Vue.js, WordPress and Shopify work, web scraping tools and dashboards. The earlier site gave 2010 as the start year; to be reconciled.</p></div><div class="mb-5"><div class="flex justify-between items-start flex-wrap gap-1"><h4 class="text-lg font-bold">Move toward DevOps, cloud and automation<span class="ml-2 text-xs px-2 py-0.5 rounded-full bg-amber-100 text-amber-700 font-medium">Draft · to verify</span></h4><span class="text-gray-600 font-medium">Year to be confirmed</span></div><p class="text-gray-700 mt-1">Docker, Nginx, CI/CD and n8n automation alongside application work.</p></div><div class="mb-5"><div class="flex justify-between items-start flex-wrap gap-1"><h4 class="text-lg font-bold">Expansion into AI agents, DevSecOps and GovTech platforms<span class="ml-2 text-xs px-2 py-0.5 rounded-full bg-amber-100 text-amber-700 font-medium">Draft · to verify</span></h4><span class="text-gray-600 font-medium">Year to be confirmed</span></div><p class="text-gray-700 mt-1">Private AI, RAG, centralized cloud management and security platform concepts.</p></div><div class="mb-5"><div class="flex justify-between items-start flex-wrap gap-1"><h4 class="text-lg font-bold">Positioned as Senior DevOps, AI &amp; Cybersecurity Engineer<span class="ml-2 text-xs px-2 py-0.5 rounded-full bg-green-100 text-green-700 font-medium">Confirmed</span></h4><span class="text-gray-600 font-medium">2026</span></div><p class="text-gray-700 mt-1">Current focus: enterprise systems, agentic platforms, cloud/DevOps and DevSecOps.</p></div></div>
+<div class="resume-section bg-white rounded-xl shadow-sm p-6"><h3 class="text-xl font-bold text-blue-600 mb-4 flex items-center"><i class="fas fa-project-diagram mr-3"></i> PORTFOLIO PROJECTS</h3>
+<div class="space-y-4"><div><h4 class="font-bold">Private AI Platform <span class="text-xs font-medium text-amber-700">· Prototype</span></h4><p class="text-gray-600 text-sm">AI &amp; Agentic Systems — Ollama, RAG, Vector DB</p></div><div><h4 class="font-bold">Enterprise AI Agent &amp; Automation Platform <span class="text-xs font-medium text-amber-700">· Concept / Planning</span></h4><p class="text-gray-600 text-sm">AI &amp; Agentic Systems — LangGraph, MCP, n8n</p></div><div><h4 class="font-bold">SME Management System <span class="text-xs font-medium text-amber-700">· Prototype</span></h4><p class="text-gray-600 text-sm">Enterprise SaaS Platforms — Django, PostgreSQL, Redis</p></div><div><h4 class="font-bold">IPTMS <span class="text-xs font-medium text-amber-700">· Prototype</span></h4><p class="text-gray-600 text-sm">Enterprise SaaS Platforms — Web App</p></div><div><h4 class="font-bold">Property Intelligence Platform <span class="text-xs font-medium text-amber-700">· Prototype</span></h4><p class="text-gray-600 text-sm">Enterprise SaaS Platforms — Python, PostgreSQL, Analytics</p></div><div><h4 class="font-bold">Centralized Cloud Management <span class="text-xs font-medium text-amber-700">· Prototype</span></h4><p class="text-gray-600 text-sm">Cloud &amp; DevOps — Docker, Terraform, Monitoring</p></div><div><h4 class="font-bold">DevSecOps CI/CD Security Automation Platform <span class="text-xs font-medium text-amber-700">· Concept / Planning</span></h4><p class="text-gray-600 text-sm">Cybersecurity &amp; DevSecOps — GitHub Actions, Trivy, SAST/DAST</p></div><div><h4 class="font-bold">AI-Powered Cybersecurity Operations Center <span class="text-xs font-medium text-amber-700">· Concept / Planning</span></h4><p class="text-gray-600 text-sm">Cybersecurity &amp; DevSecOps — Security Monitoring, AI, Dashboards</p></div><div><h4 class="font-bold">Government Centralized Information Management Platform <span class="text-xs font-medium text-amber-700">· Concept / Planning</span></h4><p class="text-gray-600 text-sm">Government &amp; GovTech — Django, IAM, PostgreSQL</p></div><div><h4 class="font-bold">Sentinel Trend Intelligence <span class="text-xs font-medium text-amber-700">· Prototype</span></h4><p class="text-gray-600 text-sm">Data &amp; Intelligence — Python, FastAPI, Dashboard</p></div><div><h4 class="font-bold">AI Automation Agency <span class="text-xs font-medium text-amber-700">· Prototype</span></h4><p class="text-gray-600 text-sm">Automation &amp; Integration — n8n, LLM, APIs</p></div><div><h4 class="font-bold">Vector Art Hub <span class="text-xs font-medium text-amber-700">· Prototype</span></h4><p class="text-gray-600 text-sm">Digital Commerce &amp; Platforms — Django, E-commerce</p></div><div><h4 class="font-bold">Pixsgell <span class="text-xs font-medium text-amber-700">· Prototype</span></h4><p class="text-gray-600 text-sm">Digital Commerce &amp; Platforms — E-commerce, Web App</p></div></div>
+<p class="text-xs text-gray-500 mt-4">N.B. This is a frontend-only HTML demonstration created to showcase the project's interface, design and user experience. The original application source code, backend implementation, proprietary business logic, infrastructure configurations and production data remain private for intellectual property and security purposes.</p></div></div>
+<div class="lg:w-1/3"><div class="resume-section bg-white rounded-xl shadow-sm p-6 mb-6"><h3 class="text-xl font-bold text-blue-600 mb-4">ENGINEERING DOMAINS</h3><div class="space-y-4"><div><h4 class="font-bold mb-1">Backend Engineering &amp; AI/ML</h4><div class="space-y-1"><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Production:</span> Python, Django, Flask, FastAPI, PostgreSQL, Redis, Celery, REST APIs</p><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Practical Project:</span> Machine Learning, LangChain</p><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Currently Learning:</span> LangGraph</p></div></div><div><h4 class="font-bold mb-1">Modern Frontend Engineering</h4><div class="space-y-1"><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Production:</span> JavaScript, React, Vue.js, Tailwind CSS, Modern HTML5</p><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Practical Project:</span> TypeScript, Next.js, HTMX, Alpine.js</p><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Currently Learning:</span> Svelte / SvelteKit</p></div></div><div><h4 class="font-bold mb-1">AI Agents &amp; Automation</h4><div class="space-y-1"><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Practical Project:</span> n8n, AI Agents, RAG, LLM Integration, Ollama, Workflow Automation</p><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Currently Learning:</span> MCP, Agent Orchestration</p></div></div><div><h4 class="font-bold mb-1">DevOps &amp; Cloud Engineering</h4><div class="space-y-1"><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Production:</span> Linux, Docker, Git, Nginx</p><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Practical Project:</span> GitHub Actions / CI-CD, Ansible, Monitoring</p><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Currently Learning:</span> Kubernetes, Terraform / OpenTofu</p></div></div><div><h4 class="font-bold mb-1">Cybersecurity &amp; DevSecOps</h4><div class="space-y-1"><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Practical Project:</span> Application &amp; API Security, OWASP, Secrets Management, Identity &amp; Access Management</p><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Currently Learning:</span> Trivy, SAST/DAST, Security Monitoring, Vulnerability Management</p></div></div><div><h4 class="font-bold mb-1">Data &amp; Infrastructure</h4><div class="space-y-1"><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Production:</span> PostgreSQL, Redis</p><p class="text-gray-600 text-sm"><span class="font-semibold text-gray-700">Practical Project:</span> Vector Databases, Data Pipelines</p></div></div></div><p class="text-xs text-gray-500 mt-4">Tier assignments are draft and to be verified.</p></div>
+<div class="resume-section bg-white rounded-xl shadow-sm p-6"><h3 class="text-xl font-bold text-blue-600 mb-4">EDUCATION</h3><div><h4 class="font-bold">Computer Science</h4><p class="text-gray-500 text-sm">2012–2016</p><p class="text-xs text-amber-700 mt-1">Draft · institution to be verified</p></div></div></div></div>
+<div class="mt-8 text-center no-print"><button onclick="window.print()" class="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 font-medium"><i class="fas fa-file-pdf mr-3"></i> Print or Save as PDF</button><p class="text-gray-500 text-sm mt-2">Choose "Save as PDF" in the print dialog.</p></div></div></section>
+<footer class="bg-gray-800 text-white py-8 no-print"><div class="container mx-auto px-4"><div class="flex flex-col md:flex-row justify-between items-center"><div class="mb-6 md:mb-0"><h3 class="text-xl font-bold mb-2">Professional Resume</h3><p class="text-gray-400">SAM BAQUIBILLAH - Senior DevOps, AI &amp; Cybersecurity Engineer</p></div>
+<div class="flex space-x-6 mb-6 md:mb-0"><a href="index.html" class="text-gray-300 hover:text-white">Home</a><a href="projects.html" class="text-gray-300 hover:text-white">Projects</a><a href="resume.html" class="text-white">Resume</a><a href="contact.html" class="text-gray-300 hover:text-white">Contact</a></div>
+<div><a href="contact.html" class="px-5 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">Get in Touch</a></div></div>
+<div class="mt-8 pt-6 border-t border-gray-700 text-center text-gray-400 text-sm"><p>&copy; 2026 SAM BAQUIBILLAH. All rights reserved.</p></div></div></footer>
+<script>
+document.getElementById('menuBtn').addEventListener('click',function(){var m=document.getElementById('mobileMenu');var h=m.classList.toggle('hidden');this.setAttribute('aria-expanded',String(!h))});
 
-    <!-- Resume Content -->
-    <section class="py-8">
-        <div class="container mx-auto px-4">
-            <!-- Resume Header -->
-            <div class="bg-white rounded-xl shadow-sm p-6 mb-6">
-                <div class="flex flex-col md:flex-row justify-between items-start">
-                    <div>
-                        <h1 class="text-3xl font-bold text-gray-900">SAM BAQUIBILLAH (SAGOR)</h1>
-                        <h2 class="text-xl text-gray-700 mt-2">Full Stack Developer | Python/Django, Flask & Custom Dev Specialist</h2>
-                        <div class="flex flex-wrap gap-4 mt-4 text-gray-600">
-                            <div class="flex items-center">
-                                <i class="fas fa-map-marker-alt mr-2"></i> Dhaka, Bangladesh
-                            </div>
-                            <div class="flex items-center">
-                                <i class="fas fa-envelope mr-2"></i> sksagor007@gmail.com
-                            </div>
-                            <div class="flex items-center">
-                                <i class="fas fa-phone mr-2"></i> +8801670-717102
-                            </div>
-                        </div>
-                    </div>
-                    <div class="mt-4 md:mt-0">
-                        <div class="inline-flex items-center px-3 py-1 bg-green-100 text-green-700 rounded-full font-medium">
-                            <i class="fas fa-circle text-green-500 mr-2"></i> Available Immediately
-                        </div>
-                    </div>
-                </div>
-                <div class="flex flex-wrap gap-3 mt-6">
-                    <a href="https://github.com/sksagor" target="_blank" class="flex items-center text-gray-600 hover:text-gray-900">
-                        <i class="fab fa-github mr-2"></i> github.com/sksagor
-                    </a>
-                    <a href="https://sksam.pythonanywhere.com/" target="_blank" class="flex items-center text-gray-600 hover:text-blue-600">
-                        <i class="fas fa-globe mr-2"></i> sksam.pythonanywhere.com
-                    </a>
-                </div>
-            </div>
-
-            <div class="flex flex-col lg:flex-row gap-6">
-                <!-- Left Column -->
-                <div class="lg:w-2/3">
-                    <!-- Professional Summary -->
-                    <div class="resume-section bg-white rounded-xl shadow-sm p-6 mb-6">
-                        <h3 class="text-xl font-bold text-blue-600 mb-4 flex items-center">
-                            <i class="fas fa-user-tie mr-3"></i> PROFESSIONAL SUMMARY
-                        </h3>
-                        <p class="text-gray-700 leading-relaxed">
-                            Full Stack Developer with 9+ years building scalable web applications and e-commerce solutions. 
-                            Expert in Python/Django ecosystem with extensive Shopify/WordPress experience. 
-                            Delivered 20+ full-stack projects, achieving 40% performance improvements and 45% traffic growth through optimized solutions.
-                        </p>
-                    </div>
-
-                    <!-- Experience -->
-                    <div class="resume-section bg-white rounded-xl shadow-sm p-6 mb-6">
-                        <h3 class="text-xl font-bold text-blue-600 mb-4 flex items-center">
-                            <i class="fas fa-briefcase mr-3"></i> EXPERIENCE
-                        </h3>
-                        <div class="mb-6">
-                            <div class="flex justify-between items-start">
-                                <h4 class="text-lg font-bold">Full Stack Developer</h4>
-                                <span class="text-gray-600 font-medium">2010–Present</span>
-                            </div>
-                            <p class="text-gray-600 mb-3">Freelance/Contract (Remote & Part-time Based)</p>
-                            <ul class="space-y-2 text-gray-700">
-                                <li class="flex">
-                                    <i class="fas fa-check text-green-500 mt-1 mr-3 flex-shrink-0"></i>
-                                    <span>Built Django-based SaaS platforms (Uptime Monitor, Student Management, Employee Systems)</span>
-                                </li>
-                                <li class="flex">
-                                    <i class="fas fa-check text-green-500 mt-1 mr-3 flex-shrink-0"></i>
-                                    <span>Developed Flask investment tracker with Vue.js frontend</span>
-                                </li>
-                                <li class="flex">
-                                    <i class="fas fa-check text-green-500 mt-1 mr-3 flex-shrink-0"></i>
-                                    <span>Created automated web scraping tools with data dashboards</span>
-                                </li>
-                                <li class="flex">
-                                    <i class="fas fa-check text-green-500 mt-1 mr-3 flex-shrink-0"></i>
-                                    <span>Multifunctional platforms WordPress Development</span>
-                                </li>
-                                <li class="flex">
-                                    <i class="fas fa-check text-green-500 mt-1 mr-3 flex-shrink-0"></i>
-                                    <span>SEO-optimized applications achieving 40% faster load times</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Projects Highlight -->
-                    <div class="resume-section bg-white rounded-xl shadow-sm p-6">
-                        <h3 class="text-xl font-bold text-blue-600 mb-4 flex items-center">
-                            <i class="fas fa-project-diagram mr-3"></i> KEY PROJECTS
-                        </h3>
-                        <div class="space-y-4">
-                            <div>
-                                <h4 class="font-bold">AI-Powered Sentiment Analysis Platform</h4>
-                                <p class="text-gray-600 text-sm">FastAPI, React, PostgreSQL, HuggingFace</p>
-                            </div>
-                            <div>
-                                <h4 class="font-bold">Django SaaS Uptime & SEO Monitor</h4>
-                                <p class="text-gray-600 text-sm">Django, React, PostgreSQL, Celery</p>
-                            </div>
-                            <div>
-                                <h4 class="font-bold">Crypto Price Prediction System</h4>
-                                <p class="text-gray-600 text-sm">FastAPI, Pandas, Scikit-learn, Chart.js</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right Column -->
-                <div class="lg:w-1/3">
-                    <!-- Skills -->
-                    <div class="resume-section bg-white rounded-xl shadow-sm p-6 mb-6">
-                        <h3 class="text-xl font-bold text-blue-600 mb-4">TECHNICAL STACK</h3>
-                        <div class="space-y-4">
-                            <div>
-                                <h4 class="font-bold mb-2">Backend</h4>
-                                <p class="text-gray-600">Python, Django, DRF, Flask, FastAPI, PHP, PostgreSQL, MySQL</p>
-                            </div>
-                            <div>
-                                <h4 class="font-bold mb-2">Frontend</h4>
-                                <p class="text-gray-600">JavaScript, React, Vue.js, HTML5, CSS3, Tailwind, jQuery</p>
-                            </div>
-                            <div>
-                                <h4 class="font-bold mb-2">E-commerce</h4>
-                                <p class="text-gray-600">Shopify (Themes/Apps), WordPress (Custom Themes/Plugins)</p>
-                            </div>
-                            <div>
-                                <h4 class="font-bold mb-2">DevOps & Tools</h4>
-                                <p class="text-gray-600">Docker, AWS, Git, Nginx, C-Panel, Redis, Celery, Pytest, VS Code</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Education -->
-                    <div class="resume-section bg-white rounded-xl shadow-sm p-6 mb-6">
-                        <h3 class="text-xl font-bold text-blue-600 mb-4">EDUCATION</h3>
-                        <div>
-                            <h4 class="font-bold">Computer Science</h4>
-                            <p class="text-gray-600">University of Technology</p>
-                            <p class="text-gray-500 text-sm">2012-2016</p>
-                        </div>
-                    </div>
-
-                    <!-- Skills Progress -->
-                    <div class="resume-section bg-white rounded-xl shadow-sm p-6">
-                        <h3 class="text-xl font-bold text-blue-600 mb-4">SKILLS PROFICIENCY</h3>
-                        <div class="space-y-4">
-                            <div>
-                                <div class="flex justify-between mb-1">
-                                    <span class="font-medium">Python/Django/Flask</span>
-                                    <span class="font-bold text-blue-600">95%</span>
-                                </div>
-                                <div class="w-full bg-gray-200 rounded-full h-2">
-                                    <div class="bg-blue-600 h-2 rounded-full" style="width: 95%"></div>
-                                </div>
-                            </div>
-                            <div>
-                                <div class="flex justify-between mb-1">
-                                    <span class="font-medium">JavaScript/React</span>
-                                    <span class="font-bold text-green-600">90%</span>
-                                </div>
-                                <div class="w-full bg-gray-200 rounded-full h-2">
-                                    <div class="bg-green-600 h-2 rounded-full" style="width: 90%"></div>
-                                </div>
-                            </div>
-                            <div>
-                                <div class="flex justify-between mb-1">
-                                    <span class="font-medium">Database Design</span>
-                                    <span class="font-bold text-purple-600">88%</span>
-                                </div>
-                                <div class="w-full bg-gray-200 rounded-full h-2">
-                                    <div class="bg-purple-600 h-2 rounded-full" style="width: 88%"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Download Button -->
-            <div class="mt-8 text-center no-print">
-                <a href="#" class="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 font-medium">
-                    <i class="fas fa-download mr-3"></i> Download PDF Resume
-                </a>
-                <p class="text-gray-500 text-sm mt-2">Print-friendly version available</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-8 no-print">
-        <div class="container mx-auto px-4">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-6 md:mb-0">
-                    <h3 class="text-xl font-bold mb-2">Professional Resume</h3>
-                    <p class="text-gray-400">SAM BAQUIBILLAH - Full Stack Developer</p>
-                </div>
-                <div class="flex space-x-6 mb-6 md:mb-0">
-                    <a href="index.html" class="text-gray-300 hover:text-white">Home</a>
-                    <a href="projects.html" class="text-gray-300 hover:text-white">Projects</a>
-                    <a href="resume.html" class="text-white">Resume</a>
-                    <a href="contact.html" class="text-gray-300 hover:text-white">Contact</a>
-                </div>
-                <div>
-                    <a href="contact.html" class="px-5 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
-                        Hire Me
-                    </a>
-                </div>
-            </div>
-            <div class="mt-8 pt-6 border-t border-gray-700 text-center text-gray-400 text-sm">
-                <p>© 2024 SAM BAQUIBILLAH. All professional information confidential.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        // Mobile menu toggle
-        document.getElementById('menuBtn').addEventListener('click', function() {
-            const menu = document.getElementById('mobileMenu');
-            menu.classList.toggle('hidden');
-        });
-
-        // Print functionality
-        function printResume() {
-            window.print();
-        }
-    </script>
-</body>
-</html>
+</script>
+</body></html>
